@@ -21,7 +21,7 @@ export function SnakeGame() {
 
   // Place food at a random position not occupied by the snake
   const spawnFood = () => {
-    let newFood;
+    let newFood: { x: number; y: number };
     while (true) {
       newFood = {
         x: Math.floor(Math.random() * GRID_SIZE),
