@@ -84,7 +84,7 @@ export function SnakeGame() {
       });
     }, INITIAL_SPEED);
     return () => clearInterval(interval);
-  }, [direction, food, gameOver]);
+  }, [direction, food, gameOver, spawnFood]);
 
   useEffect(() => {
     const canvas = canvasRef.current;
